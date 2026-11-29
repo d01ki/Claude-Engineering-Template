@@ -60,3 +60,7 @@ This template intentionally contains no runnable application. Once a stack is ch
 - Use `/verify-change` for evidence-based checks, `/root-cause-analysis` for recurring failures, and `/reflect` to propose reusable lessons.
 - See `docs/agent-engineering/` for orchestration, guardrails and autonomy policy.
 - Do not assume the included security CI is a complete secret scanner or application security test.
+
+## Trust Engineering v3
+
+Use `/outer-loop` for coordinated work, `/inner-loop` for bounded implementation, `/blast-radius` for impact assessment, and `/create-verification` for durable checks. Optional coordinator and verifier subagents are read-only advisers; the main agent owns execution. See [Trust Engineering](docs/agent-engineering/trust-engineering.md) and [feature verification map](docs/verification/feature-map.md). Run `python scripts/trust_gate.py` and `python -m unittest discover -s tests -p test_trust_gate.py` for template-only checks. Existing autonomy and approval rules remain in force.
